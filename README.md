@@ -35,7 +35,7 @@ Abre <http://localhost:8000>.
 
 ## Publicar en GitHub Pages
 
-El workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) publica el sitio al hacer push a `main` o al ejecutarlo manualmente desde GitHub Actions. En **Settings → Pages**, selecciona **GitHub Actions** como fuente si Pages aún no está configurado o si el primer despliegue no puede habilitarlo automáticamente.
+El workflow [`.github/workflows/jekyll-gh-pages.yml`](.github/workflows/jekyll-gh-pages.yml) compila y publica el sitio al hacer push a `main` o al ejecutarlo manualmente desde GitHub Actions. En **Settings → Pages**, selecciona **GitHub Actions** como fuente de publicación.
 
 URL del sitio: <https://papilink.github.io/gta/>.
 
